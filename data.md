@@ -34,7 +34,7 @@ Below are sample images used for training/testing:
 ## 3. Google Drive Dataset
 Full dataset is stored here:
 
-👉 **Drive Link: https://drive.google.com/drive/u/2/folders/1uvT6Tg-PlGUHmeMBsCsBUnv3PMtX6dPH
+👉 **Drive Link: https://drive.google.com/drive/folders/11a6LOig37ps95heGBDbgzDlzIg1PYcbb?usp=sharing
 
 Inside the Drive folder:
 - `images/` — example scenes
