@@ -12,8 +12,9 @@ The objective of training was to help the model learn to detect sidewalk-related
 
 The following figure contains both the **training/validation loss curves** and **training/validation accuracy curves** collected throughout the 500-epoch training process.
 
-![Training Curves (Loss + Accuracy)](https://github.com/niazanas8/sidewalk-detection-training/blob/main/accuracy%20and%20loss.png?raw=true)
-https://github.com/niazanas8/sidewalk-detection-training/blob/main/accuracy.png?raw=true
+![Training Curves (Loss)](https://github.com/niazanas8/sidewalk-detection-training/blob/main/accuracy%20and%20loss.png?raw=true)
+![Training Curves (Accuracy)](https://github.com/niazanas8/sidewalk-detection-training/blob/main/accuracy.png?raw=true)
+
 
 
 ### **Interpretation**
