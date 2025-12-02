@@ -14,10 +14,10 @@ Each example shows:
 # 🟦 Test 1 — Street Name + Speed Limit (OCR)
 
 **Input:**  
-![Test 1 Input](../images/input1.png)
+![Test 1 Input](https://github.com/niazanas8/sidewalk-detection-training/blob/main/input1.png?raw=true)
 
 **Output:**  
-![Test 1 Output](../images/output1.png)
+![Test 1 Output](https://github.com/niazanas8/sidewalk-detection-training/blob/main/output1.png?raw=true)
 
 **OCR Text Detected:**  
 23, SCHUYLER, SPEED LIMIT, 35
@@ -35,10 +35,10 @@ Each example shows:
 # 🟦 Test 2 — Stop Sign + Street Name
 
 **Input:**  
-![Test 2 Input](../images/input2.png)
+![Test 2 Input](https://github.com/niazanas8/sidewalk-detection-training/blob/main/input2.png?raw=true)
 
 **Output:**  
-![Test 2 Output](../images/output2.png)
+![Test 2 Output](https://github.com/niazanas8/sidewalk-detection-training/blob/main/output2.png?raw=true)
 
 **OCR Text Detected:**  
 7TH, AVE 1400, STOP
@@ -56,10 +56,10 @@ Each example shows:
 # 🟦 Test 3 — Police Officers on Bicycles (Obstacle + OCR)
 
 **Input:**  
-![Test 3 Input](../images/input3.png)
+![Test 3 Input](https://github.com/niazanas8/sidewalk-detection-training/blob/main/input3.png?raw=true)
 
 **Output:**  
-![Test 3 Output](../images/output3.png)
+![Test 3 Output](https://github.com/niazanas8/sidewalk-detection-training/blob/main/output3.png?raw=true)
 
 **OCR Text Detected:**  
 DO N( BLOCK, OLIC
@@ -77,10 +77,10 @@ DO N( BLOCK, OLIC
 # 🟦 Test 4 — Person With Cane at Crosswalk
 
 **Input:**  
-![Test 4 Input](../images/input4.png)
+![Test 4 Input](https://github.com/niazanas8/sidewalk-detection-training/blob/main/input4.png?raw=true)
 
 **Output:**  
-![Test 4 Output](../images/output4.png)
+![Test 4 Output](https://github.com/niazanas8/sidewalk-detection-training/blob/main/output4.png?raw=true)
 
 **OCR Text:**  
 None detected.
@@ -98,10 +98,10 @@ None detected.
 # 🟦 Test 5 — Bench + Bus Traffic
 
 **Input:**  
-![Test 5 Input](../images/input5.png)
+![Test 5 Input](https://github.com/niazanas8/sidewalk-detection-training/blob/main/input5.png?raw=true)
 
 **Output:**  
-![Test 5 Output](../images/output5.png)
+![Test 5 Output](https://github.com/niazanas8/sidewalk-detection-training/blob/main/output5.png?raw=true)
 
 **OCR Text Detected:**  
 SUBVSNJN
@@ -119,10 +119,10 @@ SUBVSNJN
 # 🟦 Test 6 — Busy Intersection (Traffic Light + People + Signs)
 
 **Input:**  
-![Test 6 Input](../images/input6.png)
+![Test 6 Input](https://github.com/niazanas8/sidewalk-detection-training/blob/main/input6.png?raw=true)
 
 **Output:**  
-![Test 6 Output](../images/output6.png)
+![Test 6 Output](https://github.com/niazanas8/sidewalk-detection-training/blob/main/output6.png?raw=true)
 
 **OCR Text:**  
 LISPENARD, ONE WAY, various pedestrian instructions.
@@ -139,10 +139,10 @@ LISPENARD, ONE WAY, various pedestrian instructions.
 # 🟦 Test 7 — Car Parked Near Tactile Paving
 
 **Input:**  
-![Test 7 Input](../images/input7.png)
+![Test 7 Input](https://github.com/niazanas8/sidewalk-detection-training/blob/main/input7.png?raw=true)
 
 **Output:**  
-![Test 7 Output](../images/output7.png)
+![Test 7 Output](https://github.com/niazanas8/sidewalk-detection-training/blob/main/output7.png?raw=true)
 
 **OCR Text:**  
 None detected.
@@ -159,10 +159,10 @@ None detected.
 # 🟦 Test 8 — Fire Hydrant + Trash Can (Obstacles)
 
 **Input:**  
-![Test 8 Input](../images/input8.png)
+![Test 8 Input](https://github.com/niazanas8/sidewalk-detection-training/blob/main/input8.png?raw=true)
 
 **Output:**  
-![Test 8 Output](../images/output8.png)
+![Test 8 Output](https://github.com/niazanas8/sidewalk-detection-training/blob/main/output8.png?raw=true)
 
 **OCR Text Detected:**  
 V08 (hydrant label)
@@ -179,10 +179,10 @@ V08 (hydrant label)
 # 🟦 Test 9 — Blank Street Signs (No Text)
 
 **Input:**  
-![Test 9 Input](../images/input9.png)
+![Test 9 Input](https://github.com/niazanas8/sidewalk-detection-training/blob/main/input9.png?raw=true)
 
 **Output:**  
-![Test 9 Output](../images/output9.png)
+![Test 9 Output](https://github.com/niazanas8/sidewalk-detection-training/blob/main/output9.png?raw=true)
 
 **OCR Text:**  
 None detected.
@@ -199,10 +199,10 @@ None detected.
 # 🟦 Test 10 — Yield Sign (OCR + Interpretation)
 
 **Input:**  
-![Test 10 Input](../images/input10.png)
+![Test 10 Input](https://github.com/niazanas8/sidewalk-detection-training/blob/main/input10.png?raw=true)
 
 **Output:**  
-![Test 10 Output](../images/output10.png)
+![Test 10 Output](https://github.com/niazanas8/sidewalk-detection-training/blob/main/output10.png?raw=true)
 
 **OCR Text Detected:**  
 YEILD (OCR mis-read “YIELD” due to stylization)
